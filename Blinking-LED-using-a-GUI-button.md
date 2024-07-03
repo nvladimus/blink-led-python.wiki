@@ -51,4 +51,9 @@ if __name__ == "__main__":
     widget.show()
     sys.exit(app.exec_())
 ```
-![image](https://github.com/nvladimus/blink-led-python/assets/10835134/53e55f13-1fb0-4a35-892b-dec7077644f1)
+
+# Run the code and play LED
+Launch `button-LED.py` from the Anaconda prompt and confirm that pressing the button indeed turns LED on (for how long?).
+
+![image](https://github.com/nvladimus/blink-led-python/assets/10835134/52bad75a-78e4-4511-9e82-8d2820d56b57)
+
