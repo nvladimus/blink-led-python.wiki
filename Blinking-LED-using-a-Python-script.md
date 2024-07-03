@@ -1,4 +1,4 @@
-This code does the following steps:
+This code does the following:
 * Import the nidaqmx package.
 * Define the main function that will execute the pulse sending.
 * Within the main function, use a with statement to create a task. This is necessary for resource management and ensures that the DAQmx resources are properly released when the operation is complete.
@@ -34,3 +34,5 @@ def send_pulses():
 if __name__ == "__main__":
     send_pulses()
 ```
+
+![VID_20240703_1445114652-ezgif com-crop](https://github.com/nvladimus/blink-led-python/assets/10835134/49a3527f-6be5-4db7-a6a9-dda7fb5806b6)
