@@ -57,3 +57,4 @@ Launch `button-LED.py` from the Anaconda prompt and confirm that pressing the bu
 
 ![image](https://github.com/nvladimus/blink-led-python/assets/10835134/52bad75a-78e4-4511-9e82-8d2820d56b57)
 
+![VID_20240703_162346411-ezgif com-optimize](https://github.com/nvladimus/blink-led-python/assets/10835134/3cc44543-222e-4e5a-b190-c10cdecad6e5)
