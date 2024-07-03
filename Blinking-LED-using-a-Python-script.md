@@ -1,5 +1,5 @@
 This code does the following:
-* Import the nidaqmx package.
+* Import the nidaqmx package (which contains API for NI DAQmx devices).
 * Define the main function that will execute the pulse sending.
 * Within the main function, use a with statement to create a task. This is necessary for resource management and ensures that the DAQmx resources are properly released when the operation is complete.
 * Configure a digital output channel on the specified pin (P1.0).
